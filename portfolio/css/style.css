@@ -308,6 +308,7 @@ h1,h2,h3,h4,h5 { font-family: 'Geist', sans-serif; color: #fff; }
   width: 100%; height: 100%;
   border-radius: 50%;
   object-fit: cover;
+  object-position: center top;
   border: 3px solid var(--bg);
 }
 .profile-name { font-size: 22px; font-weight: 700; }
